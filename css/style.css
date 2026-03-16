@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open sans', sans-serif;
+}
+
+body {
+    font-family: 'Open sans', sans-serif;
+    background-image: url("../assets/images/1.png");
+    background-size: 100% 100%;
+    height: 100vh;
+    color: white;
+    text-align: center;
+}
+
+.title {
+    margin-top: 40px;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+.menu {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    width: 260px;
+    height: 180px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Текст поверх */
+.card span {
+    position: relative;
+    z-index: 2;
+}
+
+/* Затемнение */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    transition: 0.4s;
+}
+
+/* Эффект при наведении */
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+.card:hover::before {
+    background: rgba(0,0,0,0.2);
+}
+
+/* Фоновые картинки */
+.snake {
+    background-image: url("../assets/images/snake-game.png");
+}
+
+.flappy {
+    background-image: url("../assets/images/bird.jpg");
+}
+
+.ttt {
+    background-image: url("../assets/images/ttt.jpg");
+}
+.rps {
+    background-image: url("../assets/images/rpc.png");
+}
